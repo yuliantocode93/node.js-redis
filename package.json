@@ -1,0 +1,27 @@
+{
+  "name": "belajar-nodejs-redis",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "transform": {
+      "^.+\\.[t|j]sx?$": "babel-jest"
+    }
+  },
+  "author": "Yulianto",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@babel/core": "^8.1.7",
+    "@babel/preset-env": "^8.1.5",
+    "@types/jest": "^30.0.0",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
+  },
+  "dependencies": {
+    "ioredis": "^6.1.1"
+  }
+}
