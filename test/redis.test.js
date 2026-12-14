@@ -1,6 +1,6 @@
 import Redis from "ioredis";
 
-describe("learn nodejs redis with JKT48", () => {
+describe("learn nodejs redis", () => {
   /**
    * @type Redis
    */
